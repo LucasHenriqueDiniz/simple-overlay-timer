@@ -1,68 +1,38 @@
 # Overlay Timer
 
-Overlay Timer is a lightweight, customizable timer/stopwatch overlay built with **Tauri v2**, **React 19**, and **TypeScript**. It stays on top of your games or work apps and gives you visual feedback, sounds, and notifications without breaking focus.
+<img src=".github/assets/in-game.webp" alt="Minecraft with two small round timers in the corner of the screen" width="100%" />
 
-## Features
+**[Download for Windows](https://github.com/LucasHenriqueDiniz/simple-overlay-timer/releases/latest)** · Timers and stopwatches that stay on top of the game. Start one with a shortcut, keep playing, and it calls you when the time is over.
 
-- 🎯 **Multiple Timers & Stopwatches** – each with its own icon, color, and shortcut
-- 👋 **Welcome Tour** – guides first-time users through creating their first timer
-- ⌨️ **Global Shortcuts** – low-level hook keeps shortcuts working even in fullscreen games
-- 🔁 **Repeats & Intervals** – countdowns can auto-repeat, with optional interval notifications
-- 🍅 **Pomodoro Presets** – two ready-to-use presets plus your own preset library
-- 🔔 **Flexible Notifications** – system toast, sound, or both; custom text per timer/interval
-- 🎨 **Customizable Overlay** – monitor selection, corner presets, compact mode, colors
-- 🕹️ **Game-Friendly Reset** – default `Ctrl+Alt+P` resets everything (configurable)
+- As many timers as you want, each with its icon, color, duration and shortcut
+- The shortcuts work inside full screen games
+- A timer can repeat by itself and warn you at intervals along the way
+- Warnings by sound, by a Windows notification, or both, with your own text
+- Pomodoro presets, for when there is no game
+- You choose the monitor, the corner and the size
 
-## Screenshots
+<img src=".github/assets/settings.webp" alt="The settings window over the game, with a boss timer and a pizza timer" width="100%" />
 
-![Settings window](.github/assets/config-screen.png)
+## Using it
 
-![Overlay timers](.github/assets/overlay.png)
+1. Open **Settings** from the icon beside the clock. The first time, a short tour helps you make the first timer.
+2. Give the timer a shortcut with Ctrl, Alt or Shift.
+3. Press it to start, and again to start over. On a stopwatch, hold it to go back to zero.
 
-## Download
+`Ctrl+Alt+P` stops everything, and can be changed.
 
-Grab the latest Windows installer from the [Releases page](https://github.com/LucasHenriqueDiniz/simple-overlay-timer/releases) and run it. The app lives in the tray and automatically keeps your previous configuration.
+## Running it
 
-## Usage
-
-1. **Open Settings** – right-click the tray icon → “Settings”.
-2. **Create timers** – choose countdown or stopwatch, icon, duration, repeats, intervals, and notifications.
-3. **Assign shortcuts** – timer shortcuts need at least one modifier (Alt/Ctrl/Shift/Meta).
-4. **Use presets** – the Keybinds tab includes Pomodoro focus/break presets; edit or create your own.
-5. **Start timers** – press the shortcut or click “Play” in the Timers tab. Tap again to restart; hold for stopwatch reset.
-6. **Reset all** – tray menu or the global reset shortcut stops every timer at once.
-
-## Development
-
-### Prerequisites
-
-- Node.js 18+ and npm
-- Rust (latest stable)
-- Windows SDK (for Windows builds)
-
-### Setup
+With Node 18 or newer and Rust, on Windows:
 
 ```bash
-# Install dependencies
 npm install
-
-# Run in development mode
 npm run tauri dev
-
-# Build for production
-npm run tauri build
+npm run tauri build      # makes the installer
 ```
 
-For packaging/distribution details, check [`DISTRIBUTION.md`](DISTRIBUTION.md).
-
-## Roadmap
-
-Planned work and upcoming releases live in [`TODO.md`](TODO.md).
+It is a [Tauri 2](https://tauri.app) app with React and TypeScript. [TODO.md](TODO.md) has what comes next.
 
 ## License
 
-Released under the [MIT License](LICENSE).
-
-## Contributing
-
-Issues and PRs are welcome. If you build a cool preset or find a bug, open a ticket so we can keep improving the overlay. Thanks!
+[MIT](LICENSE)
